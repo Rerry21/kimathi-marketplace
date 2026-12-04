@@ -2,7 +2,7 @@ import json
 import re
 import ssl
 from datetime import date, datetime, timezone
-from urllib.parse import unquote, urlunsplit
+from urllib.parse import unquote, urlsplit
 
 import asyncpg
 
